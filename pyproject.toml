@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "snapvanish"
+version = "1.0.0"
+description = "Snap your fingers and vanish from your webcam, then use the feed in any video call."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.24,<3",
+    "opencv-contrib-python>=4.8",
+    "mediapipe>=0.10.14",
+    "sounddevice>=0.4.6",
+    "pyvirtualcam>=0.11",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+snapvanish = "snapvanish.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["snapvanish*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
