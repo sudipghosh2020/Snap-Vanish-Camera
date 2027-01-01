@@ -25,7 +25,7 @@ No cloud, no accounts, no video uploads: everything runs locally on your PC.
 ---
 
 ## Features
-
+- easy to use
 - **Finger-snap detection** from live microphone audio — no keyboard needed.
   Also toggles manually with `SPACE` (and works with `--no-mic`).
 - **Clean plate ("empty room") vanish** — press `C` and step out of frame once;
